@@ -101,7 +101,7 @@ function createSetupFlow() {
 
   const brand = computed(() => {
     const name = setup.brandName.trim();
-    return name || __("Frappe Helpdesk");
+    return name || __("Oneture Technologies");
   });
 
   const waited = ref(0);

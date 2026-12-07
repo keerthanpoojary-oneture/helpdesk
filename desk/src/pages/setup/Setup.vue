@@ -9,7 +9,7 @@
       <div class="flex items-center gap-2">
         <HDLogo class="size-6 shrink-0 rounded-4" aria-hidden="true" />
         <span class="text-base font-medium text-ink-gray-9">{{
-          __("Frappe Helpdesk")
+          __("Oneture Technologies")
         }}</span>
       </div>
     </template>
@@ -35,7 +35,7 @@
         app-name="helpdesk"
         class="mx-auto w-full max-w-md"
         :label="
-          __('Help improve Frappe Helpdesk by sharing anonymous usage data')
+          __('Help improve Oneture Technologies by sharing anonymous usage data')
         "
         :error-message="__('Could not save your choice. Please try again.')"
       />

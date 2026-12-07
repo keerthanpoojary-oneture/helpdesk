@@ -172,7 +172,7 @@ function copyFixPrompt() {
 
 function fixPrompt(site: string): string {
   const list = scripts.value.map((s) => `- ${s.doctype}: ${s.name}`);
-  return `On my Frappe Helpdesk site ${site}, the HD Ticket field via_customer_portal (a checkbox)
+  return `On my Oneture Technologies site ${site}, the HD Ticket field via_customer_portal (a checkbox)
 was replaced by \`source\`, a Select field with the options "Email" and "Portal".
 
 These scripts and conditions still use the old field and need fixing:
